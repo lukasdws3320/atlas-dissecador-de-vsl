@@ -1,0 +1,17 @@
+{
+  "name": "atlas",
+  "owner": {
+    "name": "Lucas"
+  },
+  "metadata": {
+    "description": "Atlas, o dissecador de VSL"
+  },
+  "plugins": [
+    {
+      "name": "dissecador-de-vsl-atlas",
+      "source": "./plugins/dissecador-de-vsl-atlas",
+      "description": "Agente Atlas: dissecação completa de VSL (Video Sales Letter) em quatro módulos (lead, storytelling, tese de marketing e fechamento), com estrutura invisível, premissas, logic points e entrega em Word.",
+      "version": "1.0.0"
+    }
+  ]
+}

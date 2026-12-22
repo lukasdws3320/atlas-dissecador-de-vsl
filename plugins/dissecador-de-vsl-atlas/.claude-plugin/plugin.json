@@ -1,0 +1,8 @@
+{
+  "name": "dissecador-de-vsl-atlas",
+  "version": "1.0.0",
+  "description": "Agente Atlas: dissecação completa de VSL (Video Sales Letter) em quatro módulos (lead, storytelling, tese de marketing e fechamento), com estrutura invisível, premissas, logic points e entrega em Word.",
+  "author": {
+    "name": "Lucas"
+  }
+}
